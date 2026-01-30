@@ -1,0 +1,48 @@
+/* Variáveis de Design - Design Tokens */
+:root {
+  /* Cores */
+  --primary-color: #d3ad7f;
+  --dark-bg: #010103;
+  --dark-secondary: #13131a;
+  --text-light: #fff;
+  --text-dark: #000;
+  --border-color: rgba(210, 116, 22, 0.533);
+
+  /* Tamanhos de Font */
+  --font-size-base: 10px;
+  --font-size-small: 1.6rem;
+  --font-size-medium: 1.8rem;
+  --font-size-large: 2rem;
+  --font-size-xlarge: 3rem;
+  --font-size-title: 4rem;
+  --font-size-heading: 6rem;
+
+  /* Espaçamentos */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  --spacing-2xl: 5rem;
+  --spacing-3xl: 10rem;
+
+  /* Bordas e Sombras */
+  --border: 0.1rem solid var(--border-color);
+  --border-radius: 0.5rem;
+  --border-radius-lg: 1rem;
+  --shadow-light: 0 1rem 2rem rgba(0, 0, 0, 0.2);
+  --shadow-medium: 0 2px 10px rgba(0, 0, 0, 0.3);
+  --shadow-heavy: 0 0 20px rgba(0, 0, 0, 0.5);
+
+  /* Transições */
+  --transition-base: 0.2s linear;
+  --transition-smooth: 0.3s ease;
+
+  /* Alturas */
+  --height-screen: 100vh;
+
+  /* Z-index */
+  --z-header: 1000;
+  --z-navbar: 999;
+  --z-content: 1;
+}

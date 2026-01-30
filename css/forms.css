@@ -1,0 +1,218 @@
+/* Estilos de Formulários */
+
+.barra-superior {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--dark-secondary);
+  color: var(--primary-color);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-bottom: var(--border);
+  z-index: var(--z-header);
+  font-size: var(--font-size-medium);
+  font-weight: bold;
+  box-shadow: var(--shadow-medium);
+  width: 100%;
+}
+
+.barra-superior a {
+  color: var(--primary-color);
+  text-decoration: none;
+  margin: 0 var(--spacing-md);
+  transition: var(--transition-smooth);
+}
+
+.barra-superior a:hover {
+  color: var(--text-light);
+}
+
+/* Container de Formulários */
+.container-login,
+.container-cadastro {
+  width: 700px;
+  max-width: 90%;
+  background: rgba(19, 19, 26, 0.8);
+  border: var(--border);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-heavy);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-xl);
+  color: var(--text-light);
+  margin: 8rem auto 0;
+  min-height: calc(100vh - 8rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container-login header,
+.container-cadastro header {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.container-login h1,
+.container-cadastro h1 {
+  font-size: var(--font-size-heading);
+  color: var(--primary-color);
+  text-transform: capitalize;
+}
+
+/* Linhas de Input */
+.input-row {
+  display: flex;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-lg);
+}
+
+.input-container {
+  flex: 1;
+}
+
+.input-container label {
+  display: block;
+  font-size: var(--font-size-medium);
+  margin-bottom: var(--spacing-xs);
+  color: var(--primary-color);
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.input-container input {
+  width: 100%;
+  padding: var(--spacing-md);
+  font-size: var(--font-size-medium);
+  background: rgba(255, 255, 255, 0.1);
+  border: var(--border);
+  border-radius: var(--border-radius);
+  color: var(--text-light);
+  transition: all var(--transition-smooth);
+}
+
+.input-container input:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 10px rgba(211, 173, 127, 0.3);
+}
+
+.input-container input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Input com Ícone */
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-with-icon input {
+  padding-right: var(--spacing-lg);
+}
+
+.input-with-icon img {
+  position: absolute;
+  right: var(--spacing-md);
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+  filter: invert(1);
+  opacity: 0.6;
+}
+
+/* Links */
+.forgot-password {
+  display: inline-block;
+  font-size: var(--font-size-small);
+  color: var(--primary-color);
+  margin-top: var(--spacing-xs);
+  text-decoration: none;
+  transition: var(--transition-smooth);
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+  color: #b38a5a;
+}
+
+/* Botão Submit */
+.submit-button {
+  width: 100%;
+  padding: var(--spacing-md);
+  background: var(--primary-color);
+  color: var(--text-dark);
+  font-size: var(--font-size-medium);
+  font-weight: bold;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  margin-top: var(--spacing-lg);
+  transition: all var(--transition-smooth);
+  text-transform: capitalize;
+}
+
+.submit-button:hover {
+  background: #b38a5a;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-light);
+}
+
+.submit-button:active {
+  transform: translateY(0);
+}
+
+/* Footer de Formulário */
+.footer {
+  text-align: center;
+  margin-top: var(--spacing-xl);
+  color: var(--text-light);
+  font-size: var(--font-size-small);
+}
+
+.footer a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: bold;
+  transition: var(--transition-smooth);
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container-login,
+  .container-cadastro {
+    width: 90%;
+    padding: var(--spacing-lg);
+  }
+
+  .input-row {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+
+  .container-login h1,
+  .container-cadastro h1 {
+    font-size: var(--font-size-xlarge);
+  }
+}
+
+@media (max-width: 480px) {
+  .container-login,
+  .container-cadastro {
+    width: 95%;
+    padding: var(--spacing-md);
+  }
+
+  .input-container label {
+    font-size: var(--font-size-small);
+  }
+
+  .input-container input {
+    padding: var(--spacing-sm);
+    font-size: var(--font-size-small);
+  }
+}

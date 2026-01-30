@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Expresso no Ponto</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Secular+One&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="barra-superior">
+        <a href="PaginaInicial.html">☕ EXPRESSO NO PONTO</a>
+    </header>
+
+    <main class="container-cadastro">
+        <header>
+            <h1>Cadastro</h1>
+            <p style="color: rgba(211, 173, 127, 0.7); font-size: 1.3rem; margin-top: 0.5rem;">Junte-se à nossa comunidade!</p>
+        </header>
+
+        <section>
+            <form action="processa_cadastro.php" method="POST">
+                <div class="input-row">
+                    <div class="input-container">
+                        <label for="nome">Nome Completo</label>
+                        <div class="input-with-icon">
+                            <input 
+                                type="text" 
+                                id="nome" 
+                                name="nome" 
+                                placeholder="Seu nome"
+                                required>
+                            <img width="20" height="20" src="https://img.icons8.com/material-outlined/24/user--v1.png"
+                                alt="nome">
+                        </div>
+                    </div>
+
+                    <div class="input-container">
+                        <label for="email">Email</label>
+                        <div class="input-with-icon">
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                placeholder="seu@email.com"
+                                required>
+                            <img width="20" height="20" src="https://img.icons8.com/material-outlined/24/mail--v1.png"
+                                alt="email">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-container">
+                        <label for="senha">Senha</label>
+                        <div class="input-with-icon">
+                            <input 
+                                type="password" 
+                                id="senha" 
+                                name="senha" 
+                                placeholder="••••••••"
+                                required>
+                            <img width="20" height="20" src="https://img.icons8.com/ios/50/lock--v1.png"
+                                alt="senha">
+                        </div>
+                    </div>
+
+                    <div class="input-container">
+                        <label for="confirme-senha">Confirmar Senha</label>
+                        <div class="input-with-icon">
+                            <input 
+                                type="password" 
+                                id="confirme-senha" 
+                                name="confirme-senha" 
+                                placeholder="••••••••"
+                                required>
+                            <img width="20" height="20" src="https://img.icons8.com/ios/50/lock--v1.png"
+                                alt="confirmar">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-container">
+                        <label for="cpf">CPF</label>
+                        <div class="input-with-icon">
+                            <input 
+                                type="text" 
+                                id="cpf" 
+                                name="cpf" 
+                                placeholder="000.000.000-00"
+                                required>
+                            <img width="20" height="20" src="https://img.icons8.com/material-outlined/24/id-card--v1.png"
+                                alt="cpf">
+                        </div>
+                    </div>
+
+                    <div class="input-container">
+                        <label for="telefone">Telefone</label>
+                        <div class="input-with-icon">
+                            <input 
+                                type="tel" 
+                                id="telefone" 
+                                name="telefone" 
+                                placeholder="(00) 0000-0000"
+                                required>
+                            <img width="20" height="20" src="https://img.icons8.com/material-outlined/24/phone--v1.png"
+                                alt="telefone">
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-button">Cadastrar</button>
+            </form>
+        </section>
+
+        <footer class="footer">
+            <p>Já possui uma conta? <a href="PaginaLogin.html">Faça login aqui</a></p>
